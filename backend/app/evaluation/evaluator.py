@@ -1,5 +1,6 @@
 import json
 import uuid
+import os
 from pathlib import Path
 from typing import Any, Dict, List
 from sqlalchemy.orm import Session
@@ -10,7 +11,11 @@ from app.models.db_models import EvaluationResult
 from app.schemas.agent import WorkflowState
 
 DATASET_PATH = Path(__file__).resolve().parents[2] / "datasets" / "synthetic_tickets.json"
-REPORT_PATH = Path(__file__).resolve().parents[2] / "datasets" / "latest_evaluation_report.json"
+REPORT_PATH = (
+    Path("/tmp/latest_evaluation_report.json")
+    if os.environ.get("VERCEL")
+    else Path(__file__).resolve().parents[2] / "datasets" / "latest_evaluation_report.json"
+)
 
 
 def load_synthetic_dataset(limit: int = 30) -> List[Dict[str, Any]]:

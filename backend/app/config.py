@@ -1,3 +1,4 @@
+import os
 from functools import lru_cache
 from typing import List
 from pydantic_settings import BaseSettings, SettingsConfigDict
@@ -14,7 +15,11 @@ class Settings(BaseSettings):
     ai_max_retries: int = 2
     confidence_threshold: float = 0.70
 
-    database_url: str = "sqlite:///./support_triage.db"
+    database_url: str = (
+        "sqlite:////tmp/support_triage.db"
+        if os.environ.get("VERCEL")
+        else "sqlite:///./support_triage.db"
+    )
     cors_origins: str = "http://localhost:3000,http://127.0.0.1:3000"
 
     model_config = SettingsConfigDict(
