@@ -1,5 +1,4 @@
-# Support Ticket Triage Copilot [Live demo (https://support-ticket-triage-copilot.vercel.app/)]
-
+# Support Ticket Triage Copilot [Live demo](https://support-ticket-triage-copilot.vercel.app/)
 **Giftabled Foundation – Agentic AI Engineering Final Assessment**
 
 An end-to-end, production-structured **Support Ticket Triage Copilot** powered by a controlled 5-agent workflow, structured Pydantic state transitions, tool calling, SQLite persistence, a 30-ticket evaluation framework, and a responsive Next.js SaaS dashboard with mandatory **Human-in-the-Loop (HITL)** approval.
