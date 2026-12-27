@@ -1,4 +1,4 @@
-# Support Ticket Triage Copilot Live demo [(https://support-ticket-triage-copilot.vercel.app/)]
+# Support Ticket Triage Copilot [Live demo (https://support-ticket-triage-copilot.vercel.app/)]
 
 **Giftabled Foundation – Agentic AI Engineering Final Assessment**
 
